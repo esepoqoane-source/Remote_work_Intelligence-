@@ -1,0 +1,6 @@
+Question,Response,Count,Percentage,Valid responses,Missing responses
+Employee satisfaction with employer policy,Strongly Positive,539,35.65,1512,0
+Employee satisfaction with employer policy,Somewhat Positive,512,33.86,1512,0
+Employee satisfaction with employer policy,Neither positive nor negative,297,19.64,1512,0
+Employee satisfaction with employer policy,Somewhat Negative,108,7.14,1512,0
+Employee satisfaction with employer policy,Strongly Negative,56,3.7,1512,0
